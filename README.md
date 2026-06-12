@@ -1,16 +1,42 @@
-# React + Vite
+# Nexus AI Consulting - Demo Site
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+High-converting landing page for an AI automation and security consulting firm. Dark design, services with pricing tiers, FAQ accordion, live contact form.
 
-Currently, two official plugins are available:
+**Live:** [demo-site-consulting.vercel.app](https://demo-site-consulting.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![React](https://img.shields.io/badge/React-19-blue) ![Tailwind](https://img.shields.io/badge/Tailwind-4-teal) ![Vite](https://img.shields.io/badge/Vite-8-purple)
 
-## React Compiler
+## Sections
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Fixed dark nav (zinc-950)
+- Hero with gradient, animated badge, dual CTA
+- Social proof bar (stats)
+- 3 service cards with pricing and feature bullets
+- 4-step process with connector line
+- FAQ accordion (no library, pure React state)
+- Contact form with success state (routes to owner Gmail)
+- Dark footer
 
-## Expanding the ESLint configuration
+## Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+React 19 + Tailwind CSS v4 + Vite 8. Contact form POSTs to a shared Next.js API (CORS-enabled, nodemailer delivery).
+
+## Customize for a client
+
+1. Update `SERVICES` array - change titles, prices, bullets
+2. Update `PROCESS` steps
+3. Update `FAQS` array
+4. Swap brand name/color (`violet` → your color) in `src/App.jsx`
+5. Set `VITE_CONTACT_API` in `.env`
+6. `vercel --prod`
+
+## Local dev
+
+```bash
+npm install
+npm run dev
+```
+
+---
+
+Built by [Noah Page](https://noahpageit.github.io) - [Book a call](https://demo-site-consulting.vercel.app/#contact)
